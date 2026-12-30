@@ -8,7 +8,7 @@ name: CodeQL Analysis (Windows)
 on:
 
   push:
-    branches: [ "master" ]
+    branches: [ "master", "rage128-pr-codeql" ]
     paths:
       - src/**
       - cmake/**

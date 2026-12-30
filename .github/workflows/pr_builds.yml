@@ -16,6 +16,9 @@ name: Pull request builds
 
 on:
 
+  push:
+    branches: [ "rage128-pr-codeql" ]
+
   pull_request:
     types:
       - opened
